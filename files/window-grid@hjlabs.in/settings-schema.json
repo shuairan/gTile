@@ -1,0 +1,21 @@
+{
+    "layout": {
+        "type": "layout",
+        "pages": ["general"],
+        "general": { "type": "page", "title": "Window Grid", "sections": ["look", "keys"] },
+        "look": { "type": "section", "title": "Places", "keys": ["gap", "columns", "rows", "animate"] },
+        "keys": { "type": "section", "title": "Shortcuts", "keys": ["key-open", "key-grid", "key-main", "key-undo"] }
+    },
+    "gap": { "type": "spinbutton", "default": 8, "min": 0, "max": 60, "step": 2, "units": "px",
+        "description": "Space between windows" },
+    "columns": { "type": "spinbutton", "default": 6, "min": 2, "max": 12, "step": 1, "units": "",
+        "description": "Squares along the longer side of the screen" },
+    "rows": { "type": "spinbutton", "default": 4, "min": 2, "max": 12, "step": 1, "units": "",
+        "description": "Squares along the shorter side of the screen" },
+    "animate": { "type": "switch", "default": true, "description": "Windows glide to their new place" },
+    "key-open": { "type": "keybinding", "default": "<Super>g", "description": "Open the menu" },
+    "key-grid": { "type": "keybinding", "default": "<Super><Shift>g", "description": "Arrange all windows on this screen in an even grid" },
+    "key-main": { "type": "keybinding", "default": "", "description": "One big window, the others beside it" },
+    "key-undo": { "type": "keybinding", "default": "", "description": "Undo the last arrangement" },
+    "saved": { "type": "generic", "default": [] }
+}

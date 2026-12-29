@@ -1,0 +1,86 @@
+/* Neon kit: sizes and neutral colours (any theme). Neon-Grid's accents are in the theme, same classes. */
+.nk-menu { min-width: 340px; }
+.popup-menu-item.nk-item.nk-host { padding: 4px 20px; }
+.nk-icon { icon-size: 16px; }
+.nk-title { font-size: 1.35em; font-weight: bold; }
+.nk-sub { font-size: 0.95em; color: rgba(214, 224, 238, 0.74); }
+.nk-value { font-size: 2em; font-weight: bold; }
+.nk-trailing { spacing: 6px; }
+.popup-menu-item.nk-item.nk-hero-item { padding: 6px 20px 10px 20px; }
+.nk-hero { spacing: 14px; }
+.nk-hero-text { spacing: 2px; }
+.nk-badge { width: 44px; height: 44px; border-radius: 22px; background-color: rgba(255, 255, 255, 0.09); }
+.nk-hero-icon { icon-size: 24px; }
+.popup-menu-item.nk-item.nk-section-item { padding: 12px 20px 4px 20px; }
+.nk-section-title { font-size: 0.92em; font-weight: bold; color: rgba(214, 224, 238, 0.74); }
+.nk-section-note { font-size: 0.92em; color: rgba(214, 224, 238, 0.74); }
+.nk-row-box { spacing: 12px; min-height: 28px; }
+.nk-row-icon { icon-size: 18px; }
+.nk-row-title { }
+.nk-row-value { color: rgba(214, 224, 238, 0.85); }
+.nk-tick { icon-size: 16px; }
+.nk-button { min-height: 22px; padding: 7px 14px; border-radius: 18px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.09); }
+.nk-button-box { spacing: 8px; }
+.nk-icon-button { padding: 7px 10px; }
+.nk-button:hover, .nk-button:focus { background-color: rgba(255, 255, 255, 0.18); }
+.nk-button:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.nk-button:active { background-color: rgba(255, 255, 255, 0.28); }
+.nk-quiet { background-color: transparent; }
+.nk-segmented { padding: 4px; border-radius: 14px; background-color: rgba(255, 255, 255, 0.06); }
+.nk-segment { min-height: 26px; padding: 6px 8px; border-radius: 10px; border: 1px solid transparent; }
+.nk-segment-box { spacing: 4px; }
+.nk-segment:hover, .nk-segment:focus { background-color: rgba(255, 255, 255, 0.10); }
+.nk-segment:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.nk-segment:selected { font-weight: bold; background-color: rgba(255, 255, 255, 0.24); border: 1px solid rgba(255, 255, 255, 0.35); }
+.nk-meter { height: 6px; }
+.popup-menu-item.nk-item.nk-meter-item { padding: 0 20px 10px 20px; }
+.popup-menu-item.nk-item.nk-slider-item { min-height: 28px; padding: 4px 20px; spacing: 12px; }
+.popup-menu-item.nk-item.nk-row { padding: 5px 20px; }
+.popup-menu-item.nk-item.nk-hint-item { padding: 4px 20px 8px 20px; }
+.nk-slider-box { spacing: 12px; }
+.nk-slider-value { width: 3.2em; }
+.popup-menu-item.nk-item.nk-empty-item { padding: 14px 24px 18px 24px; }
+.nk-empty { spacing: 6px; }
+.nk-empty-icon { icon-size: 32px; color: rgba(214, 224, 238, 0.5); }
+.nk-empty-title { font-size: 1.1em; font-weight: bold; }
+.nk-empty-hint { text-align: center; color: rgba(214, 224, 238, 0.74); max-width: 280px; }
+.popup-menu-item.nk-item.nk-footer-item { padding: 6px 5px 0 5px; }
+.nk-footer { spacing: 4px; }
+.nk-card { padding: 10px 12px; border-radius: 12px; background-color: rgba(255, 255, 255, 0.05); }
+
+/* Window Grid: sizes and neutral colours (any theme) */
+.wg-menu { width: 420px; }
+.wg-pane { spacing: 8px; width: 380px; }
+.wg-heading { padding-top: 6px; }
+.wg-strip, .wg-strip-line { spacing: 6px; }
+.wg-window { width: 24px; height: 24px; padding: 6px; border-radius: 12px; border: 1px solid transparent; }
+.wg-window:hover, .wg-window:focus { background-color: rgba(255, 255, 255, 0.12); }
+.wg-window:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.wg-window:selected { background-color: rgba(255, 255, 255, 0.20); border: 1px solid rgba(255, 255, 255, 0.45); }
+.wg-row { spacing: 10px; }
+.wg-layouts { spacing: 16px; }
+.wg-layouts .wg-row { spacing: 19px; }
+.wg-zone { border-radius: 6px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.16); }
+.wg-zone:hover, .wg-zone:focus { background-color: rgba(255, 255, 255, 0.55); }
+.wg-zone:focus { border: 1px solid white; }
+.wg-zone.wg-taken { background-color: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.45); }
+.wg-squares { color: rgba(255, 255, 255, 1); }
+.wg-draw { spacing: 16px; }
+.wg-words { spacing: 4px; }
+.wg-draw-title { font-weight: bold; }
+.wg-card { padding: 10px; border-radius: 14px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.05); }
+.wg-card:hover, .wg-card:focus { background-color: rgba(255, 255, 255, 0.12); }
+.wg-card:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.wg-card-box { spacing: 8px; }
+.wg-card-title { font-weight: bold; }
+.wg-part { border-radius: 5px; background-color: rgba(255, 255, 255, 0.16); }
+.wg-saved { spacing: 6px; }
+.wg-restore { padding: 8px 12px; border-radius: 12px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.05); }
+.wg-restore:hover, .wg-restore:focus { background-color: rgba(255, 255, 255, 0.12); }
+.wg-restore:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.wg-note { spacing: 12px; }
+.wg-note-text { width: 238px; }
+.wg-restore { width: 294px; }
+.popup-menu-item.nk-item.wg-note-item { padding: 8px 20px 2px 20px; }
+.wg-preview { border-radius: 12px; border: 2px solid rgba(255, 255, 255, 0.85); background-color: rgba(255, 255, 255, 0.22); }
+.wg-menu .nk-hero-text { width: 306px; }

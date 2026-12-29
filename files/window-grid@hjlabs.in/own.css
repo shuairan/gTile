@@ -1,0 +1,37 @@
+
+/* Window Grid: sizes and neutral colours (any theme) */
+.wg-menu { width: 420px; }
+.wg-pane { spacing: 8px; width: 380px; }
+.wg-heading { padding-top: 6px; }
+.wg-strip, .wg-strip-line { spacing: 6px; }
+.wg-window { width: 24px; height: 24px; padding: 6px; border-radius: 12px; border: 1px solid transparent; }
+.wg-window:hover, .wg-window:focus { background-color: rgba(255, 255, 255, 0.12); }
+.wg-window:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.wg-window:selected { background-color: rgba(255, 255, 255, 0.20); border: 1px solid rgba(255, 255, 255, 0.45); }
+.wg-row { spacing: 10px; }
+.wg-layouts { spacing: 16px; }
+.wg-layouts .wg-row { spacing: 19px; }
+.wg-zone { border-radius: 6px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.16); }
+.wg-zone:hover, .wg-zone:focus { background-color: rgba(255, 255, 255, 0.55); }
+.wg-zone:focus { border: 1px solid white; }
+.wg-zone.wg-taken { background-color: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.45); }
+.wg-squares { color: rgba(255, 255, 255, 1); }
+.wg-draw { spacing: 16px; }
+.wg-words { spacing: 4px; }
+.wg-draw-title { font-weight: bold; }
+.wg-card { padding: 10px; border-radius: 14px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.05); }
+.wg-card:hover, .wg-card:focus { background-color: rgba(255, 255, 255, 0.12); }
+.wg-card:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.wg-card-box { spacing: 8px; }
+.wg-card-title { font-weight: bold; }
+.wg-part { border-radius: 5px; background-color: rgba(255, 255, 255, 0.16); }
+.wg-saved { spacing: 6px; }
+.wg-restore { padding: 8px 12px; border-radius: 12px; border: 1px solid transparent; background-color: rgba(255, 255, 255, 0.05); }
+.wg-restore:hover, .wg-restore:focus { background-color: rgba(255, 255, 255, 0.12); }
+.wg-restore:focus { border: 1px solid rgba(255, 255, 255, 0.6); }
+.wg-note { spacing: 12px; }
+.wg-note-text { width: 238px; }
+.wg-restore { width: 294px; }
+.popup-menu-item.nk-item.wg-note-item { padding: 8px 20px 2px 20px; }
+.wg-preview { border-radius: 12px; border: 2px solid rgba(255, 255, 255, 0.85); background-color: rgba(255, 255, 255, 0.22); }
+.wg-menu .nk-hero-text { width: 306px; }

@@ -1,0 +1,9 @@
+{
+    "uuid": "window-grid@hjlabs.in",
+    "name": "Window Grid",
+    "description": "Put windows side by side: click a place in a layout, draw a size on a grid, or arrange all windows at once",
+    "version": "1.0.0",
+    "cinnamon-version": ["6.0", "6.2", "6.4", "6.6"],
+    "url": "https://github.com/hemangjoshi37a/window-grid-applet",
+    "max-instances": 1
+}

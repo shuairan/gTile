@@ -1,3 +1,11 @@
+# Changelog
+
+## Window Grid 1.0.0 (2026-12-19)
+
+- New applet for Cinnamon 6, see README.md
+
+# gTile, before this fork
+
 == Changelog ==
 
 * v0.7
